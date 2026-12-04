@@ -1,12 +1,53 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Page Title</title>
+        <style>
+            body {
+                background-color: #7ca8c9;
+                color: #243447;
+            }
+
+            h1 {
+                position: absolute;
+                top: 5%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                margin: 0;
+                font-style: italic;
+                text-decoration: underline;
+            }
+
+            p1 {
+                position: absolute;
+                top: 9%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                margin: 10;
+                font-weight: bold;
+            }
+
+            .navigation {
+                position: absolute;
+                top: 15%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                display: flex;
+                justify-content: center;
+                gap: 24px;
+                box-sizing: border-box;
+                width: 80%;
+                padding: 20px;
+                background-color: white;
+                border-radius: 8px;
+            }
+        </style>
     </head>
     <body>
-        <h1>Home Screen</h1>
-        <p>Welcome to the Home Screen!</p>
-        <a href="Elements.html">Elements</a>
-        <a href="Documentation.html">Documentation</a>
+        <h1>Home</h1>
+        <p1>Assessment for University</p1>
+        <nav class="navigation">
+            <a href="Elements.html">Elements</a>
+            <a href="Documentation.html">Documentation</a>
+        </nav>
     </body>
 </html>

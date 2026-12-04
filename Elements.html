@@ -2,15 +2,83 @@
 <html>
     <head>
         <title>Page Title</title>
+        <style>
+            h1 {
+                position: absolute;
+                top: 5%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                margin: 0;
+                font-style: italic;
+            }
+        </style>
+
+        <style>
+            p {
+                position: absolute;
+                top: 8.5%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                margin: 10;
+                font-weight: bold;
+            }
+        </style>
+
+        <style>
+            Element01 {
+                position: absolute;
+                top: 8.5%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                margin: 10;
+                font-weight: bold;
+            }
+        </style>
+
+        <style>
+            .navigation {
+                position: absolute;
+                top: 15%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                display: flex;
+                justify-content: center;
+                gap: 24px;
+                box-sizing: border-box;
+                width: 80%;
+                padding: 20px;
+                background-color: white;
+                border-radius: 8px;
+            }
+        </style>
+
+        <style>
+            body {
+                background-color: #7ca8c9;
+                color: #243447;
+            }
+        </style>
+
+        <style>
+            .navigation .home-link {
+                position: absolute;
+                top: 50%;
+                left: 20px;
+                transform: translateY(-50%);
+            }
+        </style>
+
     </head>
     <body>
         <h1>Element Scenes</h1>
         <p>All 5 element scenes are available below.</p>
-        <a href="Element01/index.html">Element 01</a>
-        <a href="Element02/index.html">Element 02</a>
-        <a href="Element03/index.html">Element 03</a>
-        <a href="Element04/index.html">Element 04</a>
-        <a href="Element05/index.html">Element 05</a>
-        <a href="Home.html">Home</a>
+        <nav class="navigation">
+            <a href="Home.html" class="home-link">Home</a>
+            <a href="Element01/index.html">Element 01</a>
+            <a href="Element02/index.html">Element 02</a>
+            <a href="Element03/index.html">Element 03</a>
+            <a href="Element04/index.html">Element 04</a>
+            <a href="Element05/index.html">Element 05</a>
+        </nav>
     </body>
 </html>
