@@ -6,7 +6,19 @@
     <body>
         <h1>Documentation</h1>
         <p>Welcome to the Documentation of Element 5</p>
-        <a href="Home.html">Home</a>
+        <nav class="navigation">
+            <a href="Home.html" class="home-link">Home</a>
+        </nav>
+        <section class="welcome-section">
+            <h2>Element 5 Scene 1 Documentation</h2>
+            <p class="section-text">Element 5 Scene 1 is a scene that has used cubes to make a diamond pickaxe from minecraft. For this scene i did not source any assets and only used the texture feature and solid colours. I made this scene from accurately positioning and colouring serveral 3D cubes in order to make the shape and colour of the pickaxe. I done this by changing the X and Y coordinates of each cube and adding the correct RGB values.</p>
+            <p class="section-text">Here is some of the code i used to create this scene.</p>
+        </section>
+        <section class="second-section">
+            <h3>Element 5 Scene 2 Documentation</h3>
+            <p class="section-text">Element 5 Scene 2 is a similar scene to Scene 1, but with some variations in the arrangement and coloring of the cubes. For this scene i did source assets from online and wanted to make something different, the original plan was to create a minecraft house but that did not come to work. Instead i went with a more simplistic approach and decided to make a 5x5 grid of cubes and make a pattern using the minecraft ore assets i had sourced.</p>
+            <p class="section-text">Here is some of the code i used to create this scene.</p>
+            </section>
     </body>
 </html>
 
@@ -22,12 +34,48 @@
 </style>
 
 <style>
+    h2 {
+        margin: 0 0 12px;
+        font-style: italic;
+        text-align: center;
+    }
+</style>
+
+<style>
+    h3 {
+        margin: 0 0 12px;
+        font-style: italic;
+        text-align: center;
+    }
+</style>
+
+
+<style>
+            .navigation .home-link {
+                position: absolute;
+                top: 18.5%;
+                right: 200px;
+                transform: translateY(-50%);
+            }
+        </style>
+        
+
+<style>
     p {
         position: absolute;
-        top: 8.5%;
+        top: 10%;
         left: 50%;
         transform: translate(-50%, -50%);
-        margin: 10;
+        margin: 0;
+        font-weight: bold;
+    }
+</style>
+      
+<style>
+    .section-text {
+        position: static;
+        transform: none;
+        margin: 0 0 16px;
         font-weight: bold;
     }
 </style>
@@ -36,5 +84,50 @@
     body {
         background-color: #7ca8c9;
         color: #243447;
+    }
+</style>
+
+<style>
+    .welcome-section {
+        position: absolute;
+        top: 20%;
+        left: 50%;
+        transform: translateX(-50%);
+        box-sizing: border-box;
+        width: 80%;
+        min-height: 200px;
+        padding: 20px;
+        background-color: white;
+        border-radius: 8px;
+    }
+
+    .welcome-section p {
+        position: static;
+        transform: none;
+        margin: 0;
+    }
+
+    .welcome-section .section-text,
+    .second-section .section-text {
+        margin: 0 0 16px;
+    }
+
+    .second-section {
+        position: absolute;
+        top: 48%;
+        left: 50%;
+        transform: translateX(-50%);
+        box-sizing: border-box;
+        width: 80%;
+        min-height: 200px;
+        padding: 20px;
+        background-color: white;
+        border-radius: 8px;
+    }
+
+    .second-section p {
+        position: static;
+        transform: none;
+        margin: 0;
     }
 </style>
