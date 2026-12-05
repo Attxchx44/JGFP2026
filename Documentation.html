@@ -12,12 +12,39 @@
         <section class="welcome-section">
             <h2>Element 5 Scene 1 Documentation</h2>
             <p class="section-text">Element 5 Scene 1 is a scene that has used cubes to make a diamond pickaxe from minecraft. For this scene i did not source any assets and only used the texture feature and solid colours. I made this scene from accurately positioning and colouring serveral 3D cubes in order to make the shape and colour of the pickaxe. I done this by changing the X and Y coordinates of each cube and adding the correct RGB values.</p>
-            <p class="section-text">Here is some of the code i used to create this scene.</p>
+            <p class="section-text">function createBox10(scene: Scene) {
+  let box = MeshBuilder.CreateBox("box10", { size: 1 }, scene);
+  box.position.y = 9.5;
+  box.position.x = 7;
+   var texture = new StandardMaterial("reflective", scene);
+    texture.diffuseColor = new Color3(0, 150, 42);
+    box.material = texture;
+  return box;
+}</p>
+<p class="section-text">This code creates a textured box with a specific position and material. I had to change the colours for the handle and the head as they were not the same and i had to find that colour that matched the original from the game. I now understand how to create shapes and how to alter their positions and changing materials to make a variety of different things.</p>
         </section>
         <section class="second-section">
             <h3>Element 5 Scene 2 Documentation</h3>
             <p class="section-text">Element 5 Scene 2 is a similar scene to Scene 1, but with some variations in the arrangement and coloring of the cubes. For this scene i did source assets from online and wanted to make something different, the original plan was to create a minecraft house but that did not come to work. Instead i went with a more simplistic approach and decided to make a 5x5 grid of cubes and make a pattern using the minecraft ore assets i had sourced.</p>
-            <p class="section-text">Here is some of the code i used to create this scene.</p>
+            <p class="section-text">function createTexturedBox(
+  scene: Scene,
+  name: string,
+  x: number,
+  y: number,
+  textureName: string,
+) {
+  const box = MeshBuilder.CreateBox(name, { width: 1, height: 1 }, scene);
+  box.position.x = x;
+  box.position.y = y;
+  box.position.z = 1;
+
+  const texture = new StandardMaterial("reflective", scene);
+  texture.ambientTexture = new Texture(`./assets/${textureName}.png`, scene);
+  texture.diffuseColor = new Color3(1, 1, 1);
+  box.material = texture;
+  return box;
+}</p>
+<p class="section-text">This code works as an array of textured boxes, allowing for the creation of more complex scenes with multiple elements. It still has all the same variables like position and material and the RGB values. If i had more time, i would have liked to create something more complex and show off my skills more effectively. This scene demonstrates my ability to create a variety of different objects with different textures and i have the knowledge on how to create a pattern using X and Y positions.</p>
             </section>
     </body>
 </html>
@@ -90,12 +117,12 @@
 <style>
     .welcome-section {
         position: absolute;
-        top: 20%;
+        top: 15%;
         left: 50%;
         transform: translateX(-50%);
         box-sizing: border-box;
         width: 80%;
-        min-height: 200px;
+        min-height: 280px;
         padding: 20px;
         background-color: white;
         border-radius: 8px;
@@ -114,12 +141,12 @@
 
     .second-section {
         position: absolute;
-        top: 48%;
+        top: 55%;
         left: 50%;
         transform: translateX(-50%);
         box-sizing: border-box;
         width: 80%;
-        min-height: 200px;
+        min-height: 300px;
         padding: 20px;
         background-color: white;
         border-radius: 8px;
